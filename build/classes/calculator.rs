@@ -1,3 +1,0 @@
-calculator
-close
-cal
