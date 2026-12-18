@@ -1,4 +1,4 @@
-# Calculator
+# Desktop Calculator
 
 ### Simple Desktop Calculator Application
 
